@@ -4,6 +4,23 @@ A tiny free Mac menu-bar app that gives you a **laser pointer** and a **pen to w
 
 Made for presenting `.pptx` files in **Keynote** (free on every Mac) with two screens, so you don't need a PowerPoint subscription just to present.
 
+## Why I made this
+
+I was paying for a Microsoft 365 subscription for one reason: to **present** my PowerPoint files. I didn't use it to make slides. I only used it to stand in front of people with two screens, slides on the projector and my notes on my laptop.
+
+Then I realised Keynote, which comes free with every Mac, already does that. It opens `.pptx` files and has the same two-screen presenter view. So I could cancel the subscription.
+
+But two things were missing, and I use them every time I present:
+
+1. **No laser pointer.** In PowerPoint I could point at a number or a chart so the room knew exactly where to look. In Keynote on the Mac there is no laser pointer, only the plain mouse arrow.
+2. **No pen to write on the slide.** I like to circle a number, underline a line or draw an arrow while I talk. Keynote on the Mac can't do that during a slideshow.
+
+The tools I found for this were paid, or they took over the screen and **stopped my Keynote slideshow** the moment I started drawing.
+
+So I made ScreenPen by March. It's a small free app that adds exactly those two things, a laser dot and a pen, on top of any presentation app, without interrupting the slideshow. With Keynote plus ScreenPen I have everything I used PowerPoint for, and I don't pay a monthly subscription just to present.
+
+If you're paying for PowerPoint only to present, this might save you the subscription too.
+
 - Red laser dot that follows your mouse
 - Draw on the slide in 6 colours, change pen size, undo
 - Works on two screens: point or draw wherever your mouse is
