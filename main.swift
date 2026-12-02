@@ -244,7 +244,7 @@ final class AppController: NSObject, NSApplicationDelegate {
         help.isEnabled = false
         menu.addItem(help)
         menu.addItem(.separator())
-        let quit = NSMenuItem(title: "Quit ScreenPen by March", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
+        let quit = NSMenuItem(title: "Quit ScreenPen", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         menu.addItem(quit)
         statusItem.menu = menu
         updateStatus()

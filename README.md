@@ -49,13 +49,13 @@ You can also use the **✎** icon in the menu bar.
 
 ## Install (ready-made app)
 
-1. Download **ScreenPen-by-March.zip** from [Releases](../../releases) and unzip it.
-2. Drag **ScreenPen by March.app** into your **Applications** folder.
+1. Download **ScreenPen.zip** from [Releases](../../releases) and unzip it.
+2. Drag **ScreenPen.app** into your **Applications** folder.
 3. The first time, **right-click the app → Open → Open**. (The app isn't signed with a paid Apple developer account, so macOS shows an "unidentified developer" warning. Right-click → Open gets past it once.)
    If macOS still blocks it: **System Settings → Privacy & Security → Open Anyway**.
-4. When asked, allow **Accessibility** (System Settings → Privacy & Security → Accessibility → turn on ScreenPen by March). This only lets the app notice when you change slides so it can wipe the ink. Everything else works without it.
+4. When asked, allow **Accessibility** (System Settings → Privacy & Security → Accessibility → turn on ScreenPen). This only lets the app notice when you change slides so it can wipe the ink. Everything else works without it.
 
-Optional: start it automatically — **System Settings → General → Login Items → +** → ScreenPen by March.
+Optional: start it automatically — **System Settings → General → Login Items → +** → ScreenPen.
 
 ## Using it with Keynote
 
@@ -68,8 +68,8 @@ Optional: start it automatically — **System Settings → General → Login Ite
 Needs macOS 13+ and Xcode Command Line Tools (`xcode-select --install`).
 
 ```
-git clone https://github.com/marchalongkot/screenpen-by-march.git
-bash screenpen-by-march/build.sh
+git clone https://github.com/marchalongkot/screenpen.git
+bash screenpen/build.sh
 ```
 
 The app appears in `build/`. Drag it into Applications.
