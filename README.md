@@ -1,4 +1,4 @@
-# ScreenPen by March
+# ScreenPen
 
 A tiny free Mac menu-bar app that gives you a **laser pointer** and a **pen to write on screen** while you present — on top of Keynote, PowerPoint, a PDF, a browser, anything.
 
@@ -17,7 +17,7 @@ But two things were missing, and I use them every time I present:
 
 The tools I found for this were paid, or they took over the screen and **stopped my Keynote slideshow** the moment I started drawing.
 
-So I made ScreenPen by March. It's a small free app that adds exactly those two things, a laser dot and a pen, on top of any presentation app, without interrupting the slideshow. With Keynote plus ScreenPen I have everything I used PowerPoint for, and I don't pay a monthly subscription just to present.
+So I made ScreenPen. It's a small free app that adds exactly those two things, a laser dot and a pen, on top of any presentation app, without interrupting the slideshow. With Keynote plus ScreenPen I have everything I used PowerPoint for, and I don't pay a monthly subscription just to present.
 
 If you're paying for PowerPoint only to present, this might save you the subscription too.
 
